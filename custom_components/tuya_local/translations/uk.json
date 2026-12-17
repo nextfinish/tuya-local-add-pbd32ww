@@ -453,6 +453,7 @@
                     "mode": {
                         "state": {
                             "laundry": "Висушити білизну",
+                            "night": "Ніч",
                             "purify": "Очистити",
                             "continuous": "Постійний"
                         }

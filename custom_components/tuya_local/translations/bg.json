@@ -453,6 +453,7 @@
                     "mode": {
                         "state": {
                             "laundry": "Сухо пране",
+                            "night": "Нощ",
                             "purify": "Пречистете",
                             "continuous": "Непрекъснато"
                         }

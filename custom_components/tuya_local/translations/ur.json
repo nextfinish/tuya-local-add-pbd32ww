@@ -453,6 +453,7 @@
                     "mode": {
                         "state": {
                             "laundry": "خشک کپڑے",
+                            "night": "رات",
                             "purify": "پاک کریں۔",
                             "continuous": "مسلسل"
                         }

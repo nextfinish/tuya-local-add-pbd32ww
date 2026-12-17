@@ -453,6 +453,7 @@
                     "mode": {
                         "state": {
                             "laundry": "Tørk klær",
+                            "night": "Natt",
                             "purify": "Rens",
                             "continuous": "Kontinuerlig"
                         }

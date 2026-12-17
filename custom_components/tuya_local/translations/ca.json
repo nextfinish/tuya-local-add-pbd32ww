@@ -491,6 +491,7 @@
                     "mode": {
                         "state": {
                             "laundry": "Roba eixuta",
+                            "night": "Nit",
                             "purify": "Purifica",
                             "continuous": "Continu"
                         }

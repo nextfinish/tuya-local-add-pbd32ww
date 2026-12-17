@@ -453,6 +453,7 @@
                     "mode": {
                         "state": {
                             "laundry": "Wäsche trocknen",
+                            "night": "Nacht",
                             "purify": "Reinigen",
                             "continuous": "Dauerbetrieb"
                         }

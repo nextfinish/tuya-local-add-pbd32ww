@@ -393,6 +393,7 @@
                     "mode": {
                         "state": {
                             "laundry": "mdi:tshirt-crew",
+                            "night": "mdi:weather-night",
                             "purify": "mdi:air-filter",
                             "continuous": "mdi:fan"
                         }

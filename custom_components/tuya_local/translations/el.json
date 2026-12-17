@@ -453,6 +453,7 @@
                     "mode": {
                         "state": {
                             "laundry": "Στέγνωμα ρούχων",
+                            "night": "Νύχτα",
                             "purify": "Καθαρισμός",
                             "continuous": "Συνεχής"
                         }

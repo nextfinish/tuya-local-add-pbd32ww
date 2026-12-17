@@ -453,6 +453,7 @@
                     "mode": {
                         "state": {
                             "laundry": "Uscare rufe",
+                            "night": "Noapte",
                             "purify": "Purificare",
                             "continuous": "Continuu"
                         }

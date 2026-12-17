@@ -453,6 +453,7 @@
                     "mode": {
                         "state": {
                             "laundry": "Suszenie ubrania",
+                            "night": "Noc",
                             "purify": "Oczyszczanie",
                             "continuous": "Ciągły"
                         }

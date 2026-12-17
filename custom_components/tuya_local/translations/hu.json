@@ -453,6 +453,7 @@
                     "mode": {
                         "state": {
                             "laundry": "DSzáraz ruhák",
+                            "night": "Éjszakai",
                             "purify": "Tisztítás",
                             "continuous": "Folyamatos"
                         }

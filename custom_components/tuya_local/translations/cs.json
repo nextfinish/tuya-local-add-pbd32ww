@@ -453,6 +453,7 @@
                     "mode": {
                         "state": {
                             "laundry": "Sušení prádla",
+                            "night": "Noc",
                             "purify": "Očistit",
                             "continuous": "Nepřetržitý"
                         }

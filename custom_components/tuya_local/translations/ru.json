@@ -453,6 +453,7 @@
                     "mode": {
                         "state": {
                             "laundry": "Сушка одежды",
+                            "night": "Ночь",
                             "purify": "Очистка",
                             "continuous": "Непрерывный"
                         }

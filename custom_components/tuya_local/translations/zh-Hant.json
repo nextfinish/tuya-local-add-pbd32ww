@@ -453,6 +453,7 @@
                     "mode": {
                         "state": {
                             "laundry": "烘乾衣物",
+                            "night": "夜間",
                             "purify": "淨化",
                             "continuous": "連續"
                         }

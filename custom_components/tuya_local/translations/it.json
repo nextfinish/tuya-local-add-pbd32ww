@@ -453,6 +453,7 @@
                     "mode": {
                         "state": {
                             "laundry": "Asciuga biancheria",
+                            "night": "Notte",
                             "purify": "Purifica",
                             "continuous": "Continuo"
                         }
