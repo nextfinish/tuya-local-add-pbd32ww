@@ -28,7 +28,7 @@ entities:
           - dps_val: "1"
             value: purify
           - dps_val: "2"
-            value: laundry
+            value: dry_clothes
       - id: 6
         type: integer
         name: current_humidity

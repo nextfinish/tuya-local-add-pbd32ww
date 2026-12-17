@@ -452,7 +452,8 @@
                 "state_attributes": {
                     "mode": {
                         "state": {
-                            "laundry": "Висушити білизну",
+                            "dry_clothes": "Висушити білизну",
+                            "laundry": "Прання",
                             "night": "Ніч",
                             "purify": "Очистити",
                             "continuous": "Постійний"

@@ -29,7 +29,7 @@ entities:
           - dps_val: Dehumi
             value: continuous
           - dps_val: Drying
-            value: laundry
+            value: dry_clothes
           - dps_val: AirPurification
             value: purify
       - id: 6

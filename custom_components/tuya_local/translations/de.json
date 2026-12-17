@@ -452,7 +452,8 @@
                 "state_attributes": {
                     "mode": {
                         "state": {
-                            "laundry": "Wäsche trocknen",
+                            "dry_clothes": "Wäsche trocknen",
+                            "laundry": "Wäsche",
                             "night": "Nacht",
                             "purify": "Reinigen",
                             "continuous": "Dauerbetrieb"

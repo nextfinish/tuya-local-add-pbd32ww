@@ -24,7 +24,7 @@ entities:
         name: mode
         mapping:
           - dps_val: dry_clothes
-            value: laundry
+            value: dry_clothes
           - dps_val: sleep_mode
             value: sleep
           - dps_val: manual_dehumidify

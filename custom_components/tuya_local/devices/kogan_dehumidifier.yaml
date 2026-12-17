@@ -22,7 +22,7 @@ entities:
           - dps_val: high
             value: boost
           - dps_val: quickdry
-            value: laundry
+            value: dry_clothes
       - id: 3
         name: current_humidity
         type: integer

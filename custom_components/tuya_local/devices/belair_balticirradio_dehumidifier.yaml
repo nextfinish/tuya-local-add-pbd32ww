@@ -29,7 +29,7 @@ entities:
           - dps_val: Fan
             value: purify
           - dps_val: Dry
-            value: laundry
+            value: dry_clothes
           - dps_val: Smart
             value: normal
   - entity: fan

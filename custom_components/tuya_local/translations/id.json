@@ -452,7 +452,8 @@
                 "state_attributes": {
                     "mode": {
                         "state": {
-                            "laundry": "Pakaian Kering",
+                            "dry_clothes": "Pakaian Kering",
+                            "laundry": "Laundry",
                             "night": "Malam",
                             "purify": "Penjernih",
                             "continuous": "Terus menerus"

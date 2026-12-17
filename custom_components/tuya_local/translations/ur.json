@@ -452,7 +452,8 @@
                 "state_attributes": {
                     "mode": {
                         "state": {
-                            "laundry": "خشک کپڑے",
+                            "dry_clothes": "خشک کپڑے",
+                            "laundry": "لانڈری",
                             "night": "رات",
                             "purify": "پاک کریں۔",
                             "continuous": "مسلسل"

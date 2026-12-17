@@ -24,7 +24,7 @@ entities:
           - dps_val: auto
             value: auto
           - dps_val: laundry
-            value: laundry
+            value: dry_clothes
           - dps_val: purify
             value: purify
       - id: 16

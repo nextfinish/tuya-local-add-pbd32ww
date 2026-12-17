@@ -452,7 +452,8 @@
                 "state_attributes": {
                     "mode": {
                         "state": {
-                            "laundry": "Сушка одежды",
+                            "dry_clothes": "Сушка одежды",
+                            "laundry": "Бельё",
                             "night": "Ночь",
                             "purify": "Очистка",
                             "continuous": "Непрерывный"

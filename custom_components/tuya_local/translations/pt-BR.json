@@ -452,7 +452,8 @@
                 "state_attributes": {
                     "mode": {
                         "state": {
-                            "laundry": "Roupa seca",
+                            "dry_clothes": "Secagem de roupa",
+                            "laundry": "Lavanderia",
                             "night": "Noite",
                             "purify": "Purificar",
                             "continuous": "Contínuo"

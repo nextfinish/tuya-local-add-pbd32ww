@@ -42,7 +42,7 @@ entities:
             value: normal
             available: is_aleco
           - dps_val: Strong
-            value: laundry
+            value: dry_clothes
             available: is_orbegozo
           - dps_val: Auto
             value: auto

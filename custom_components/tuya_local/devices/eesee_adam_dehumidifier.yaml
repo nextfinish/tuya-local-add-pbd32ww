@@ -23,7 +23,7 @@ entities:
           - dps_val: manual
             value: normal
           - dps_val: laundry
-            value: laundry
+            value: dry_clothes
       - id: 16
         type: integer
         name: current_humidity

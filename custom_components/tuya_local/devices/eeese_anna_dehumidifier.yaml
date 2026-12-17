@@ -24,7 +24,7 @@ entities:
           - dps_val: Auto
             value: auto
           - dps_val: Laundrydrying
-            value: laundry
+            value: dry_clothes
           - dps_val: Sleeping
             value: sleep
           - dps_val: Purifying

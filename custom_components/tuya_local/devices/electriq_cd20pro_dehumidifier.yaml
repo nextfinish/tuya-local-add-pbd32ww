@@ -31,7 +31,7 @@ entities:
           - dps_val: low
             value: eco
           - dps_val: high
-            value: laundry
+            value: dry_clothes
           - dps_val: fan
             value: purify
       - id: 3

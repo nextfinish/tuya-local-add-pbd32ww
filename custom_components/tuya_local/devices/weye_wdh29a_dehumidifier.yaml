@@ -26,7 +26,7 @@ entities:
           - dps_val: dehumidify
             value: normal
           - dps_val: dry
-            value: laundry
+            value: dry_clothes
           - dps_val: sleep
             value: sleep
       - id: 6

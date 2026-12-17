@@ -26,7 +26,7 @@ entities:
           - dps_val: dehumidify
             value: normal
           - dps_val: drying
-            value: laundry
+            value: dry_clothes
           - dps_val: winding
             value: purify
       - id: 6

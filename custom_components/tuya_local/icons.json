@@ -392,6 +392,7 @@
                 "state_attributes": {
                     "mode": {
                         "state": {
+                            "dry_clothes": "mdi:tshirt-crew",
                             "laundry": "mdi:tshirt-crew",
                             "night": "mdi:weather-night",
                             "purify": "mdi:air-filter",

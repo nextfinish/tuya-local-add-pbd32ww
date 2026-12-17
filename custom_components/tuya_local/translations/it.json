@@ -452,7 +452,8 @@
                 "state_attributes": {
                     "mode": {
                         "state": {
-                            "laundry": "Asciuga biancheria",
+                            "dry_clothes": "Asciuga biancheria",
+                            "laundry": "Bucato",
                             "night": "Notte",
                             "purify": "Purifica",
                             "continuous": "Continuo"

@@ -452,7 +452,8 @@
                 "state_attributes": {
                     "mode": {
                         "state": {
-                            "laundry": "Sušení prádla",
+                            "dry_clothes": "Sušení prádla",
+                            "laundry": "Prádlo",
                             "night": "Noc",
                             "purify": "Očistit",
                             "continuous": "Nepřetržitý"

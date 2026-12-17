@@ -30,7 +30,7 @@ entities:
           - dps_val: rainy
             value: boost
           - dps_val: dry
-            value: laundry
+            value: dry_clothes
           - dps_val: sleep
             value: sleep
   - entity: switch

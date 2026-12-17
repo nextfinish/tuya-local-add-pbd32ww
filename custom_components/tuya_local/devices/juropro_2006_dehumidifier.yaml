@@ -29,7 +29,7 @@ entities:
           - dps_val: false
             value: normal
           - dps_val: true
-            value: laundry
+            value: dry_clothes
   - entity: fan
     dps:
       - id: 1

@@ -23,7 +23,7 @@ entities:
           - dps_val: "2"
             value: boost
           - dps_val: "3"
-            value: laundry
+            value: dry_clothes
       - id: 4
         type: integer
         name: humidity

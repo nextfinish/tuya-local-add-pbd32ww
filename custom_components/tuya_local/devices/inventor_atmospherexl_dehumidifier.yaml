@@ -47,7 +47,7 @@ entities:
           - dps_val: manual
             value: normal
           - dps_val: drying
-            value: laundry
+            value: dry_clothes
           - dps_val: night
             value: sleep
       - id: 6

@@ -452,7 +452,8 @@
                 "state_attributes": {
                     "mode": {
                         "state": {
-                            "laundry": "DSzáraz ruhák",
+                            "dry_clothes": "Ruhaszárítás",
+                            "laundry": "Ruhaszárítás",
                             "night": "Éjszakai",
                             "purify": "Tisztítás",
                             "continuous": "Folyamatos"
@@ -763,7 +764,6 @@
                     "24h": "24 óra",
                     "30m": "30 perc",
                     "1m": "1 perc"
-                    
                 }
             },
             "mopping": {

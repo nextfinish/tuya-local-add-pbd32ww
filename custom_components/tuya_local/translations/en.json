@@ -452,7 +452,8 @@
                 "state_attributes": {
                     "mode": {
                         "state": {
-                            "laundry": "Dry clothes",
+                            "dry_clothes": "Dry Clothes",
+                            "laundry": "Laundry",
                             "night": "Night",
                             "purify": "Purify",
                             "continuous": "Continuous"

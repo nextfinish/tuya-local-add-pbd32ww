@@ -452,7 +452,8 @@
                 "state_attributes": {
                     "mode": {
                         "state": {
-                            "laundry": "Στέγνωμα ρούχων",
+                            "dry_clothes": "Στέγνωμα ρούχων",
+                            "laundry": "Ρούχα",
                             "night": "Νύχτα",
                             "purify": "Καθαρισμός",
                             "continuous": "Συνεχής"

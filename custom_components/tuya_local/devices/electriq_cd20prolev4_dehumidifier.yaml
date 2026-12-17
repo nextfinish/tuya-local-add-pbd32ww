@@ -33,7 +33,7 @@ entities:
           - dps_val: Fan
             value: purify
           - dps_val: Laundry
-            value: laundry
+            value: dry_clothes
   - entity: fan
     dps:
       - id: 1

@@ -25,7 +25,7 @@ entities:
           - dps_val: "Dehumidify"
             value: normal
           - dps_val: Laundry
-            value: laundry
+            value: dry_clothes
           - dps_val: Fan
             value: purify
       - id: 6

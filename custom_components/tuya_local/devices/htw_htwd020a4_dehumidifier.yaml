@@ -30,7 +30,7 @@ entities:
           - dps_val: "1"
             value: normal
           - dps_val: "2"
-            value: laundry
+            value: dry_clothes
           - dps_val: "3"
             value: sleep
           - dps_val: "4"

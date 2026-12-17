@@ -452,7 +452,8 @@
                 "state_attributes": {
                     "mode": {
                         "state": {
-                            "laundry": "洗濯乾燥",
+                            "dry_clothes": "洗濯乾燥",
+                            "laundry": "ランドリー",
                             "night": "夜間",
                             "purify": "浄化",
                             "continuous": "連続"

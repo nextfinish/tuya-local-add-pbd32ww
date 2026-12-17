@@ -452,7 +452,8 @@
                 "state_attributes": {
                     "mode": {
                         "state": {
-                            "laundry": "Tørk klær",
+                            "dry_clothes": "Tørk klær",
+                            "laundry": "Klesvask",
                             "night": "Natt",
                             "purify": "Rens",
                             "continuous": "Kontinuerlig"

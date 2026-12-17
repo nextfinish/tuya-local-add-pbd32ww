@@ -490,7 +490,8 @@
                 "state_attributes": {
                     "mode": {
                         "state": {
-                            "laundry": "Roba eixuta",
+                            "dry_clothes": "Roba eixuta",
+                            "laundry": "Bugada",
                             "night": "Nit",
                             "purify": "Purifica",
                             "continuous": "Continu"

@@ -452,7 +452,8 @@
                 "state_attributes": {
                     "mode": {
                         "state": {
-                            "laundry": "Сухо пране",
+                            "dry_clothes": "Сухо пране",
+                            "laundry": "Пране",
                             "night": "Нощ",
                             "purify": "Пречистете",
                             "continuous": "Непрекъснато"
@@ -764,7 +765,6 @@
                     "24h": "24 часа",
                     "30m": "30 минути",
                     "1m": "1 минута"
-                    
                 }
             },
             "mopping": {
