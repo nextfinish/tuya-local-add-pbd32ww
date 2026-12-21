@@ -982,3 +982,6 @@ Further device support has been made with the assistance of users. Please consid
 - [tstirrat](https://github.com/tstirrat) for contributing improvements to Brilliant 22629/06 RGB+W controller.
 - [theskipster](https://github.com/theskipster) for contributing support for GoPool IG1 pool pump.
 - [WGrobler](https://github.com/WGrobler) for contributing support for Deye solar air conditioner.
+- [cmurken](https://github.com/cmurken) for contributing support for Pro Breeze 40" Bladeless tower fan.
+- [WebWire-NL](https://github.com/WebWire-NL) for contributing support for Cecotec Conga 11090 Spin Revolution Home&Wash mopping vacuum.
+- [doaelectronics-coder](https://github.com/doaelectronics-coder) for contributing improvements to Atorch DT20HBW.
